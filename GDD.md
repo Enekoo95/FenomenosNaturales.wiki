@@ -1,6 +1,6 @@
 # GDD
 ## Overview
-###La idea principal es un ambiente procedural que con fenómenos naturales y ver como se va degradando el ambiente con el paso de fénomenos.
+La idea principal es un ambiente procedural que con fenómenos naturales y ver como se va degradando el ambiente con el paso de fénomenos.
 ## Project Pillars
 ###
 ## Project Flow
