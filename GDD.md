@@ -19,7 +19,7 @@ Utilizar shaders para modificar y adaptar los materiales del entorno dependiendo
 Utilizar VFX y partículas para representar los diferentes fenómenos naturales y conseguir que tengan un resultado visual creíble.
 
 ## Project Flow
-Estos son los principales estados por los que puede pasar el proyecto
+Estos son los principales estados por los que puede pasar el proyecto:
 
 <img width="960" height="720" alt="Project flow" src="https://github.com/user-attachments/assets/b6c0e493-b847-466f-9261-06f9b626213d" />
 
