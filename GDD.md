@@ -31,33 +31,33 @@ Sistema encargado de generar proceduralmente el entorno natural.
 
 La generación podrá incluir diferentes elementos como: terreno, vegetación, árboles, rocas o agua.
 
-Objetivos:Investigar técnicas de generación procedural, crear diferentes configuraciones del entorno y crear una base sobre la que posteriormente puedan actuar los fenómenos naturales.
+Objetivos: Investigar técnicas de generación procedural, crear diferentes configuraciones del entorno y crear una base sobre la que posteriormente puedan actuar los fenómenos naturales.
 
 ### Sistema de Fenómenos Naturales
 
 Sistema encargado de controlar los diferentes fenómenos naturales que pueden producirse dentro del entorno. Cada fenómeno tendrá unas características diferentes y afectará de distinta manera a los elementos del escenario.
 
-Por ejemplo: Lluvia:
+Por ejemplo: 
 
-Agua.
-Suelo mojado.
-Charcos.
-Vegetación afectada.
+Lluvia:
+
+Agua, suelo mojado, charcosy vegetación afectada.
 
 Fuego:
 
-Vegetación quemada.
-Humo.
-Brasas.
-Superficies afectadas.
+Vegetación quemada, humo, brasas y superficies afectadas.
 
 ### Sistema de Degradación
 
+Sistema encargado de modificar el estado de los elementos del entorno cuando son afectados por un fenómeno natural. Los elementos podrán tener diferentes estados dependiendo de la intensidad o duración de la interacción.
 
+Objetivos: Representar la evolución del entorno, conseguir que los efectos de los fenómenos sean progresivos e investigar diferentes métodos para almacenar y modificar el estado de los elementos.
 
 ### Shaders y VFX
 
+Sistemas encargados de representar visualmente los fenómenos naturales y los efectos sobre ellos.
 
+Objetivos: Investigar y desarrollar shaders y VFX, representar fenómenos naturales y estados de degradación y conseguir una buena integración entre los fenómenos y la degradación en el entorno.
 
 ## Tutorialización + Accessibilidad
 ###
