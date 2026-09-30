@@ -25,7 +25,39 @@ Estos son los principales estados por los que puede pasar el proyecto:
 
 
 ## Features y Sistemas
-###
+### Generación Procedural
+
+Sistema encargado de generar proceduralmente el entorno natural.
+
+La generación podrá incluir diferentes elementos como: terreno, vegetación, árboles, rocas o agua.
+
+Objetivos:Investigar técnicas de generación procedural, crear diferentes configuraciones del entorno y crear una base sobre la que posteriormente puedan actuar los fenómenos naturales.
+
+### Sistema de Fenómenos Naturales
+
+Sistema encargado de controlar los diferentes fenómenos naturales que pueden producirse dentro del entorno. Cada fenómeno tendrá unas características diferentes y afectará de distinta manera a los elementos del escenario.
+
+Por ejemplo: Lluvia:
+
+Agua.
+Suelo mojado.
+Charcos.
+Vegetación afectada.
+
+Fuego:
+
+Vegetación quemada.
+Humo.
+Brasas.
+Superficies afectadas.
+
+### Sistema de Degradación
+
+
+
+### Shaders y VFX
+
+
 
 ## Tutorialización + Accessibilidad
 ###
